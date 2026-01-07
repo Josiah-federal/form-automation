@@ -1,0 +1,4 @@
+name,password,message,select_option,checkbox
+Josiah,pass123,Hello from automation,2,true
+Anna,secret456,Second submission,1,false
+Mark,pass789,Playwright bot,3,true
